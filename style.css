@@ -3,3 +3,13 @@ html {
     width: 100%;
   }
   
+  nav {
+    padding: 20px;
+    background-color: #161B22;
+  } 
+
+  nav a {
+    color: #F0F6FC;
+    text-decoration: none;
+    margin-right: 30px;
+  }
