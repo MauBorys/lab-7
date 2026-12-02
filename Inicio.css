@@ -4,7 +4,7 @@ html {
     background-color: #30184F;
   }
 
-body {
+#cuerpo {
   background-color: #e0d6ee; /* Color del cuadro donde va el texto */
   border-radius: 16px;       /* Orillas redondas */
   padding: 24px;             /* Espacio interno para el texto */
