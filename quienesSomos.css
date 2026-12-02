@@ -1,3 +1,55 @@
+/* Estilo general de la página */
 body {
-    background-color: #ede3fa ;
+    background-color: #e8eef0;
+    font-family: Arial, sans-serif;
+    color: #303d43;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Título principal */
+h1 {
+    color: #405b66;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+/* Descripción del equipo */
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Recuadro de integrantes */
+#integrantes {
+    background-color: #f8fafb;
+    padding: 25px;
+    margin-top: 30px;
+    border: 2px solid #bdcdd3;
+    border-radius: 12px;
+}
+
+/* Título del recuadro */
+#integrantes h2 {
+    color: #405b66;
+    text-align: center;
+}
+
+/* Lista sin viñetas */
+#integrantes ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Cada integrante */
+#integrantes li {
+    background-color: #e1e9ed;
+    margin-bottom: 10px;
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 18px;
 }
