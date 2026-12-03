@@ -1,8 +1,3 @@
- html {
-    height: 100%;
-    width: 100%;
-  }
-
  #cuerpo {
       font-family: Arial, sans-serif;
       max-width: auto;
@@ -21,16 +16,12 @@
       color: #2a5d8f;
       margin-top: 30px;
     }
-    ul.contacto {
+    ul {
       padding-left: 20px;
     }
     li {
       margin-bottom: 6px;
       text-align: center;
-    }
-
-    li.nav-item{
-      margin-bottom: 0px;
     }
     em {
       color: #777;
