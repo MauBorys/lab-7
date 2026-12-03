@@ -5,7 +5,7 @@ html {
   }
 
 #cuerpo {
-  background-color: #e0d6ee; /* Color del cuadro donde va el texto */
+  background-color: #025373; /* Color del cuadro donde va el texto */
   border-radius: 16px;       /* Orillas redondas */
   padding: 24px;             /* Espacio interno para el texto */
   margin: 20px;              /* Espacio externo para que se noten las esquinas */
@@ -29,7 +29,7 @@ h2{
 
 h1 {
     font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;   
-    color : #30184F;
+    color :chartreuse;
 }
   
 .black {
@@ -41,14 +41,14 @@ font-weight: bold;
     font-family: "Times New Roman";
     font-weight: bold;
     color: #580787;
-    background-color: #ffffff; /* Color de fondo */
+    background-color: #04BFBF; /* Color de fondo */
     border-radius: 12px;       /* Orillas redondas */
     padding: 16px;
     border: dashed ;
 }
 
 .post {
-  background-color: #e9decb; /* Color de fondo */
+  background-color: #04BFBF; /* Color de fondo */
   border-radius: 12px;       /* Orillas redondas */
   padding: 16px;             /* Espacio entre el texto y el borde del cuadro */
   /*text-align: justify;       /* Opcional: si también lo quieres justificado */
@@ -57,8 +57,12 @@ font-weight: bold;
 .colum2 img{
     width: 100%; 
     height: auto;
-    border-color: #ffffff;
+    border-color: #04BFBF;
     border-radius: 10%;
     border-style: solid;
     display: block;
+}
+
+.card-text{
+    color: #04BFBF;
 }
