@@ -6,28 +6,30 @@
   <title>Contacto</title>
   <link rel="stylesheet" href="contactro_stilos.css">
   <link rel="stylesheet" href="style.css">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
-   <script src="contacto_func.js" defer></script>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
 </head>
-<body>
+<body class="body_contacto">
 
-  <ul class="nav nav-tabs">
-    <li class="nav-item">
-      <a class="nav-link" href="index.html">Inicio</a>
-    </li>
-    <li class="nav-item">
-     <a class="nav-link" href="quienesSomos.html">Quiénes somos</a>
-    </li>
-    <li class="nav-item">
-     <a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a>
-    </li>
+   <ul class="nav nav-tabs">
+  <li class="nav-item">
+    <a class="nav-link" href="index.html">Inicio</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link active" aria-current="page" href="quienesSomos.html">Quiénes somos</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="contacto.html">Contacto</a>
+  </li>
   </ul>
-
-  <div id="cuerpo">
   <h1>Contacto</h1>
 
-  <p>¿Quieres ponerte en contacto con nuestro grupo? Estas son las formas de hacerlo.</p>
+  <p class="center">¿Quieres ponerte en contacto con nuestro grupo? Estas son las formas de hacerlo.</p>
 
+  <hr>
+
+  <div class="container-fluid">
+  <div class="row row-cols-2">
+  <div class="col border border-3 center espacio">
   <h2>Correos electrónicos</h2>
   <ul>
   <li>Jorge Duarte: jorge.duarte@grupoejemplo.com</li>
@@ -39,9 +41,11 @@
   <li>Eduardo López Carrillo: eduardo.lopez@grupoejemplo.com</li>
   <li>Victor Manuel Vilchis López: victor.vilchis@grupoejemplo.com</li>
 </ul>
+</div>
 
+  <div class="col border border-3 center espacio">
   <h2>Teléfonos</h2>
-  <ul class ="contacto">
+  <ul>
   <li>Jorge Duarte: (000) 555-0110</li>
   <li>Mauricio Salas Borys: (000) 555-0111</li>
   <li>Michelle Parga: (000) 555-0112</li>
@@ -52,82 +56,89 @@
   <li>Eduardo López Carrillo: (000) 555-0117</li>
   <li>Victor Manuel Vilchis López: (000) 555-0118</li>
 </ul>
-
+  </div>
+  <div class="col border border-3 center espacio">
   <h2>Horario de atención</h2>
   <p>Lunes a viernes, de 9:00 a 17:00.</p>
-
+  </div>
+  <div class="col border border-3 center espacio">
   <h2>Cómo llegar</h2>
   <p>Calle Ejemplo 123, Ciudad Modelo. Puedes llegar en autobús (línea 5, parada Plaza Central).</p>
-
-  <h2>Envíanos un mensaje</h2>
-<form id="formulario">
-  <label for="nombre">Nombre</label>
-  <input type="text" id="nombre">
-
-  <label for="correo">Correo</label>
-  <input type="email" id="correo">
-
-  <label for="mensaje">Mensaje</label>
-  <textarea id="mensaje" rows="4"></textarea>
-
-  <button type="submit">Enviar</button>
-</form>
-<p id="mensaje-resultado"></p>
+  </div>
 </div>
-<footer class="footer container-fluid">
-    <div class="grid text-center grid-cols-3">
-      <div><h4>Equipo</h4></div>
-      <div><h4>Correos</h4></div>
-      <div><h4>Nombre de equipo</h4></div>
-    </div>
+
+<div class="container-fluid">
+
+<form id="formulario">
+  <h2>Envianos un mensaje</h2>
+  <div class="row">
+  <div class="col">
+  <label for="sizesInputDefault" class="form-label">Nombre:</label>
+  <input class="form-control texto" type="text" id="sizesInputDefault" placeholder="Ingresa tu nombre" aria-label="Default input example">
+  </div>
+  <div class="col">
+  <label for="exampleFormControlInput" class="form-label mb-2 ">Correo:</label>
+  <input type="email" class="form-control texto" id="exampleFormControlInput" placeholder="nombre@ejemplo.com">
+  </div>
+  </div>
+
+  <div class="form-field center">
+  <label for="exampleFormControlTextarea2" class="form-label mensaje">Mensaje:</label>
+  <textarea class="form-control" id="exampleFormControlTextarea2" placeholder="Añade un mensaje para nosotros" rows="4"></textarea>
+  </div>
+
+  <div id="liveAlertPlaceholder"></div>
+<button type="button" class="btn-solid theme-primary flex-grow-0" id="liveAlertBtn">Enviar</button>
+</form>
+</div>
+<footer class="footer">
+
     <div class="container">
+
       <div class="footer-row">
 
-           <div class="grid grid-cols-3">
-            <div class="footer-links"> 
-              <ul>
-                <li><a href="#">Juan José Guzmán</a></li>
-                <li><a href="#">Jorge Duarte</a></li>
-                <li><a href="#">Michelle Parga</a></li>
-                <li><a href="#">Mauricio Salas Borys</a></li>
-                <li><a href="#">Viridiana Espinosa</a></li>
-                <li><a href="#">Daniela Yamilet Santiago García</a></li>
-                <li><a href="#">Angel Santiago</a></li>
-                <li><a href="#">Victor Manuel Vilchis López</a></li>
-                <li><a href="#">Eduardo López Carrillo</a></li>
-              </ul>
-            </div>
-            <div class="footer-links">
-          
-              <ul>
-                <li><a href="#">Juan José Guzmán: juan.guzman@grupoejemplo.com</a></li>
-                <li><a href="#">Jorge Duarte: jorge.duarte@grupoejemplo.com</a></li>
-                <li><a href="#">Michelle Parga: michelle.parga@grupoejemplo.com</a></li>
-                <li><a href="#">Mauricio: Mauricio.Salas@grupoejemplo.com</a></li>
-                <li><a href="#">Viridiana Espinosa: viridiana.espinosa@grupoejemplo.com</a></li>
-                <li><a href="#">Daniela Yamilet Santiago García: daniela.santiago@grupoejemplo.com</a></li>
-                <li><a href="#">Angel Santiago: angel.santiago@grupoejemplo.com</a></li>
-                <li><a href="#">Victor Manuel Vilchis López: victor.vilchis@grupoejemplo.com</a></li>
-                <li><a href="#">Eduardo López Carrillo: eduardo.lopez@grupoejemplo.com</a></li>
-              </ul>
-            </div>
+        <div class="footer-links">
+          <h4>Equipo</h4>
+          <ul>
+            <li><a href="#">Juan</a></li>
+            <li><a href="#">Jorge</a></li>
+            <li><a href="#">Michell</a></li>
+            <li><a href="#">Mauricio</a></li>
+            <li><a href="#">Viridiana</a></li>
+            <li><a href="#">Daniela</a></li>
+            <li><a href="#">Angel</a></li>
+            <li><a href="#">Victor</a></li>
+            <li><a href="#">Eduardo</a></li>
+          </ul>
+        </div>
+         <div class="footer-links">
+          <h4>Correos</h4>
+          <ul>
+            <li><a href="#">Juan@equipo4.com</a></li>
+            <li><a href="#">Jorge@equipo4.com</a></li>
+            <li><a href="#">Michell@equipo4.com</a></li>
+            <li><a href="#">Mauricio@equipo4.com</a></li>
+            <li><a href="#">Viridiana@equipo4.com</a></li>
+            <li><a href="#">Daniela@equipo4.com</a></li>
+            <li><a href="#">Angel@equipo4.com</a></li>
+            <li><a href="#">Victor@equipo4.com</a></li>
+            <li><a href="#">Eduardo@equipo4.com</a></li>
+          </ul>
+        </div>
+               <div class="footer-links">
+          <h4>Nombre de equipo</h4>
+          <ul>
+            <li><a href="#">Las jovenes promesas de la programación</a></li>
 
-            <div class="footer-links">
-          
-              <ul>
-                <li><a href="#">Las jovenes promesas de la programación</a></li>
+          </ul>
 
-              </ul>
+      </div>
 
-            </div>
-          </div>
-          
-            
     </div>
-    </div>
+
   </footer>
-
-
+  <script src="contacto_func.js" defer></script>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+  <script src="contacto_func.js" defer></script>
 </body>
-<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
 </html>
