@@ -23,6 +23,12 @@
       margin-bottom: 6px;
       text-align: center;
     }
+    li.nav-item{
+      margin-bottom: 0px;
+    }
+    li.pie-pagina{
+      text-align: left;
+    }
     em {
       color: #777;
     }
